@@ -1,17 +1,9 @@
 # CSC4480-Final Project README
 
-Step 1: Open VScode and get the data from the API in python
+Step 1: Open Oracle SQL Developer and connect to your database. 
 
-Step 2: Open Oracle, 
-load the data from load_data.sql, 
-tables in tables.sql, 
-queries in nba.queries.sql
+Step 2: Open create_tables.sql and run it as a script.
 
-Step 3:
-run in order of 
-tables.sql
-load_data.sql
-nba.queries.sql
+Step 3: Open load_data.sql and run it as a script. It ends with a COMMIT. 
 
-Step 4:
-read the output
+step 4: Open nba_project_queries.sql in a new worksheet and run the statements one at a time, in order. queries 1-4 retreive the data and the last query inserts a negative test case.
