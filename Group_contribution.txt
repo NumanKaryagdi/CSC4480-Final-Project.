@@ -1,1 +1,6 @@
+Group Contributions:
+Joseph O'Sullivan: ER diagram and Schema Design
+Jack Thompson: SQL implementation and table creation
+Numan Karyagdi: Queries and ReadME
+Jacob McDermond: Coordination, Sample Data and ReadME
 
