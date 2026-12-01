@@ -7,4 +7,5 @@ tables.sql
 load_data.sql
 nba.queries.sql
 
-
+Step 3:
+read the output
