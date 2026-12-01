@@ -2,5 +2,7 @@ Group Contributions:
 Joseph O'Sullivan: ER diagram and Schema Design
 Jack Thompson: SQL implementation and table creation
 Numan Karyagdi: Queries and ReadME
-Jacob McDermond: Coordination, Sample Data and ReadME
+Jacob McDermond: Coordination, Sample Data/scripting and ReadME
 
+
+This is the accurate representation of our collaborated work. We recently got together and created this github and came together to commit everything. The commits are not as accurate as this contribution statement.
