@@ -3,7 +3,7 @@
 Step 1: Open VScode and get the data from the API in python
 
 Step 2: Open Oracle, 
-Load the data from load_data.sql, 
+load the data from load_data.sql, 
 tables in tables.sql, 
 queries in nba.queries.sql
 
